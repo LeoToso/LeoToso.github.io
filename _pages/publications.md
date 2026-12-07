@@ -7,7 +7,7 @@ permalink: /publications/
 <ul>
 <li><b>LF. Toso</b>, Y. LeCun, J. Anderson, O. Bounou <a href="https://arxiv.org/abs/2610.07540">"Preserving Unstable Modes Through Inverse Dynamics in JEPA World Models"</a>. Under review.</li>
 
-<li>,S. Maity, S. Modak, <b>LF. Toso</b> <a href="https://arxiv.org/pdf/2611.21879">"Adaptive Memory for Online Reinforcement Learning
+<li>S. Maity, S. Modak, <b>LF. Toso</b> <a href="https://arxiv.org/pdf/2611.21879">"Adaptive Memory for Online Reinforcement Learning
 under Sparse Model Changes"</a>. Under review.</li>
   
 <li><b>LF. Toso</b>, J. Anderson, R. Pinot, N. Gupta <a href="https://arxiv.org/abs/2609.36660">"Byzantine-Robust Federated Representation Learning"</a>. Under review.</li>

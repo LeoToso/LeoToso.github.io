@@ -12,7 +12,7 @@ I'm a Presidential and CAIRFI (Capital One) fellow in the EE Department at Colum
 
 I received the Electrical Engineering <b>Distinguished Teaching Award</b> from Columbia University for teaching <b>E4650</b> Convex Optimization.
 
-This fall, I'm visiting Prof. [Aaron Ames](https://www.bipedalrobotics.com) at Caltech.
+This fall, I visited Prof. [Aaron Ames](https://www.bipedalrobotics.com) at Caltech.
 
 <!--split-->
 

@@ -5,6 +5,13 @@ permalink: /talks/
 ---
 
 <ul>
+
+<li>USC (Professor Stephen Tu). "Preserving Unstable Modes Through Inverse Dynamics in JEPA World Models". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
+
+<li>CUNY (Hunter Math & Stat Colloquium). "Physics-informed learning under mixing: How physical knowledge speeds up learning". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
+
+<li>Caltech (Professor Franca Hoffmann). "Physics-informed learning under mixing: How physical knowledge speeds up learning". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
+  
 <li>NESCW, Princeton. "Physics-informed learning under mixing: How physical knowledge speeds up learning". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
 
 <li>IfA coffee talk, ETH Zurich, Switzerland. "Foundation Control Policies: From Multitask LQR To Invariant Joint-Embedding Predictive Architectures". <a href="https://drive.google.com/file/d/1NJpWG5QbXFT6d-H931JnX62sZuBms_rH/view?usp=sharing">Slides.</a></li>

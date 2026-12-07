@@ -6,7 +6,15 @@ permalink: /talks/
 
 <ul>
 
-<li>USC (Professor Stephen Tu). "Preserving Unstable Modes Through Inverse Dynamics in JEPA World Models". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
+<li>UPenn (Professor Nikolai Matni). "Control-aware Visual Representation Learning for Planning with World Models". </li>
+
+<li>UCLA (Professor Anushri Dixit). "Control-aware Visual Representation Learning for Planning with World Models". </li>
+
+<li>Caltech (Professor Adam Wierman). "Control-aware Visual Representation Learning for Planning with World Models". </li>
+
+<li>Caltech (Professor Aaron Ames). "Control-aware Visual Representation Learning for Planning with World Models". </li>
+
+<li>USC (Professor Stephen Tu). "Preserving Unstable Modes Through Inverse Dynamics in JEPA World Models". </li>
 
 <li>CUNY (Hunter Math & Stat Colloquium). "Physics-informed learning under mixing: How physical knowledge speeds up learning". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
 

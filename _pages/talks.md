@@ -16,7 +16,7 @@ permalink: /talks/
 
 <li>USC (Professor Stephen Tu). "Preserving Unstable Modes Through Inverse Dynamics in JEPA World Models". </li>
 
-<li>CUNY (Hunter Math & Stat Colloquium). "Physics-informed learning under mixing: How physical knowledge speeds up learning". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
+<li>CUNY (Hunter Math & Stat Colloquium). "Physics-informed learning under mixing: How physical knowledge speeds up learning". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a> <a href="https://us02web.zoom.us/rec/play/tEHQll_d4VvPbDg7I4iE7tr49-6CqNxMVvOZMVVB2N44RmcUN_2auG4GsQSAWICJFhW973HVjRJVUSs.dduZWNPHqND16IkD?accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&oldStyle=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fus02web.zoom.us%2Frec%2Fshare%2FEVeesEvo1eGvffvkAJrOmUI5WVsScuQrCGYld_3OTdw9amJ-K78rnkufcDAtSf9X.0Q4cQl8yda9V2TNU">Video.</a></li>
 
 <li>Caltech (Professor Franca Hoffmann). "Physics-informed learning under mixing: How physical knowledge speeds up learning". <a href="https://drive.google.com/file/d/103bQHFrP_N6CMjFMHMPhXjAOHUyoIHVV/view?usp=sharing">Slides.</a></li>
   

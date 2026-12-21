@@ -6,6 +6,10 @@ permalink: /talks/
 
 <ul>
 
+<li>CDC 2026, Hawaii, USA. (<a href="https://cdc26-genai.github.io/">GenAI workshop</a>). "Control-aware Visual Representation Learning for Planning with World Models". </li>
+
+<li>CDC 2026, Hawaii, USA. "Multitask LQG Control: Performance and Generalization Bounds". </li>
+
 <li>UPenn (Professor Nikolai Matni). "Control-aware Visual Representation Learning for Planning with World Models". </li>
 
 <li>UCLA (Professor Anushri Dixit). "Control-aware Visual Representation Learning for Planning with World Models". </li>

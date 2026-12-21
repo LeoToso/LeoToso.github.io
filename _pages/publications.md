@@ -24,7 +24,7 @@ under Sparse Model Changes"</a>. Under review.</li>
 
 <li>C. Stamouli<sup>*</sup>, <b>LF. Toso<sup>*</sup></b>, A. Tsiamis, G. Pappas, J. Anderson, <a href="https://arxiv.org/abs/2509.19266">"Policy Gradient Bounds in Multitask LQR"</a>. IEEE L-CSS, 2025. ACC 2026.</li>
 
-<li>K. Fallah, <b>LF. Toso</b>, J. Anderson, <a href="https://arxiv.org/abs/2507.09026">"On the Gradient Domination of the LQG Problem"</a>. Under review.</li>
+<li>K. Fallah<sup>*</sup>, <b>LF. Toso<sup>*</sup></b>, J. Anderson, <a href="https://arxiv.org/abs/2507.09026">"On the Gradient Domination of the LQG Problem"</a>. Under review.</li>
 
 <li><b>LF. Toso</b>, L. Ye, J. Anderson, <a href="https://arxiv.org/abs/2505.01348">"Learning Stabilizing Policies via an Unstable Subspace Representation"</a>. CDC 2025 (<a href="https://www.ee.columbia.edu/news/phd-student-leonardo-toso-receives-outstanding-paper-award-ieee-conference-decision-and"><b>Outstanding Paper Award</b></a>).</li>
 

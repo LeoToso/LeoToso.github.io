@@ -6,6 +6,8 @@ permalink: /talks/
 
 <ul>
 
+<li>NYU (Professor Yann LeCun). "Control-aware Visual Representation Learning for Planning with World Models". </li>
+
 <li>CDC 2026, Hawaii, USA. (<a href="https://cdc26-genai.github.io/">GenAI workshop</a>). "Control-aware Visual Representation Learning for Planning with World Models". </li>
 
 <li>CDC 2026, Hawaii, USA. "Multitask LQG Control: Performance and Generalization Bounds". </li>
